@@ -4,3 +4,18 @@ __pycache__/
 .DS_Store
 *.egg-info/
 dist/
+
+# Geheimnisse und lokale Daten nie einchecken
+.env
+.env.*
+**/.claude/settings.local.json
+CLAUDE.local.md
+*.pem
+*.key
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+!.env.example
